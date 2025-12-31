@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hey</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<div id="app">
+
+  <!-- EMERGENCY -->
+  <div class="screen active" id="emergency">
+    <h1>🚨 Emergency!!!</h1>
+    <p>Please check this.</p>
+    <div class="btn-group">
+      <button id="yesBtn" onclick="handleYes()">YES</button>
+      <button id="noBtn" onclick="handleNo()">NO</button>
+    </div>
+  </div>
+
+  <!-- POPUP -->
+  <div class="popup hidden" id="popup">
+    <div class="popup-box fade">
+      <img id="catImg" />
+      <p id="popupText"></p>
+      <div class="btn-group">
+        <button onclick="handleYes()">Open</button>
+        <button onclick="handleNo()">Ignore</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SURPRISE FLOW -->
+  <div class="screen" id="surprise">
+    <img class="happy-img" src="./assets/images/cat/happy.png" alt="happy">
+    <p>There’s a surprise for you. Click below.</p>
+    <button onclick="next('flowers')">Show surprise</button>
+  </div>
+
+  <div class="screen" id="flowers">
+    <img class="flower-img" src="./assets/images/ai-generated-gift-wrapped-bouquet-of-flowers-for-valentines-and-wedding-isolated-on-transparent-background-free-png.png" alt="flowers">
+    <p>You like flowers naa 🌸 It’s for you.</p>
+    <button onclick="next('song')">Take flowers</button>
+  </div>
+
+  <div class="screen" id="song">
+    <button onclick="playFunny()">Play song</button>
+  </div>
+
+  <div class="screen" id="oops">
+    <img id="laughImg" class="happy-img laugh-img" src="./assets/images/cat/laugh.png" alt="laugh" style="display:none">
+    <p id="oopsText" class="oops-text">Oops… sorry 😅 wrong one.</p>
+  </div>
+
+  <div class="screen" id="gift">
+    <img class="surprise-img" src="./assets/images/cat/surprise.png" alt="surprise">
+    <p>This one’s for you 🎁</p>
+    <button onclick="goToStars()">Open</button>
+  </div>
+
+</div>
+
+<audio id="funny" src="./assets/audio/funny.mp3"></audio>
+<audio id="real" src="./assets/audio/real.mp3"></audio>
+
+</body>
+</html>

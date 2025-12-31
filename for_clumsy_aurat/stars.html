@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✨</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="stars.js" defer></script>
+</head>
+
+<body class="space">
+
+  <!-- INTRO SPLASH -->
+  <div id="introSplash" class="splash">
+    <div class="splash-content">
+      <div class="splash-title">your 2025 gallery</div>
+      <div class="splash-sub">click to enter</div>
+      <button class="enter-btn" onclick="enterGallery()">Enter</button>
+    </div>
+  </div>
+
+  <!-- STARS CONTAINER -->
+  <div id="stars" class="stars-container">
+    <!-- stars injected by JS -->
+  </div>
+
+  <!-- AUDIO TOGGLE -->
+  <button id="audioToggle" class="audio-toggle" aria-pressed="false" aria-label="Toggle background audio">🔊</button>
+
+  <!-- PHOTO POPUP -->
+  <div id="photoPopup" class="popup hidden">
+    <div class="popup-box">
+      <div class="photo-frame">
+        <img id="photo" alt="memory" />
+      </div>
+      <button onclick="closePhoto()">Close</button>
+    </div>
+  </div>
+
+  <!-- GALLERY POPUP -->
+  <div id="galleryPopup" class="popup hidden">
+    <div class="popup-box">
+      <div id="galleryGrid" class="gallery-grid"></div>
+      <button onclick="document.getElementById('galleryPopup').classList.add('hidden')">Close Gallery</button>
+    </div>
+  </div>
+
+  <!-- LETTER ICON (appears after 6–7 stars) -->
+  <div id="letter" class="letter hidden">
+    <button onclick="openLetter()">📜 Open letter</button>
+  </div>
+
+  <!-- LETTER MODAL -->
+  <div id="letterModal" class="popup hidden">
+    <div class="popup-box">
+      <p id="letterText">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+      <button onclick="closeLetter()">Read</button>
+    </div>
+  </div>
+
+</body>
+</html>
